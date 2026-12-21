@@ -1,0 +1,33 @@
+{
+ "n": 3330,
+ "name": "Triangles Explorer",
+ "function": "explores triangles term by term: nth term, running sum, average and what comes next",
+ "palette": "#f97316",
+ "layout": "split",
+ "port": 33300,
+ "defaults": [
+  3.0,
+  1.732,
+  10.0,
+  1.0
+ ],
+ "result": [
+  18.59,
+  107.94,
+  10.79,
+  20.32
+ ],
+ "inputs": [
+  "First term",
+  "Step between terms",
+  "How many terms",
+  "Scale factor"
+ ],
+ "outputs": [
+  "Last term",
+  "Sum of terms",
+  "Average term",
+  "Next term"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 16 L106 98 H14Z\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"8\"/></svg>"
+}
